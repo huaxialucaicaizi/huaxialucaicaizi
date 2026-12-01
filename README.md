@@ -44,12 +44,12 @@
 
 | 步骤 | Skill | 做什么 |
 | --- | --- | --- |
-| 第 1 步 | **ai-sources · AI 信息源** | 跟谁学 AI：科技媒体、博主和课程推荐。 |
-| 第 2 步 | **ai-for-my-job · 我的岗位怎么用 AI** | 按你的岗位找出 AI 能帮上忙的工作。 |
-| 第 3 步 | **setup-doctor · 安装报错医生** | 装 AI 工具时遇到报错，对照官方资料一步步排障。 |
-| 第 4 步 | **prompt-coach · 提示词教练** | 带你把问题问清楚，写出更好用的提示词。 |
-| 第 5 步 | **skill-maker · 做自己的 Skill** | 把你常做的工作封装成可复用的 Skill。 |
-| 第 6 步 | **first-build · 做出第一个作品** | 从一个小问题出发，用 AI 做出你的第一个作品。 |
+| 第 1 步 | **[ai-sources · AI 信息源](https://github.com/huaxialucaicaizi/ai-from-zero/blob/main/ai-sources/README.md)** | 官方一手源 + 课程避坑判断标准。 |
+| 第 2 步 | **[ai-for-my-job · 我的岗位怎么用 AI](https://github.com/huaxialucaicaizi/ai-from-zero/blob/main/ai-for-my-job/README.md)** | 按你的岗位找出 AI 能帮上忙的工作。 |
+| 第 3 步 | **[setup-doctor · 安装报错医生](https://github.com/huaxialucaicaizi/ai-from-zero/blob/main/setup-doctor/README.md)** | 装 AI 工具时遇到报错，对照官方资料一步步排障。 |
+| 第 4 步 | **[prompt-coach · 提示词教练](https://github.com/huaxialucaicaizi/ai-from-zero/blob/main/prompt-coach/README.md)** | 带你把问题问清楚，写出更好用的提示词。 |
+| 第 5 步 | **[skill-maker · 做自己的 Skill](https://github.com/huaxialucaicaizi/ai-from-zero/blob/main/skill-maker/README.md)** | 把你常做的工作封装成可复用的 Skill。 |
+| 第 6 步 | **[first-build · 做出第一个作品](https://github.com/huaxialucaicaizi/ai-from-zero/blob/main/first-build/README.md)** | 一句话做可双击打开的单文件网页。 |
 
 ### 02 · 打工人办公｜AI 办公 Skills 套装
 
