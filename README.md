@@ -37,7 +37,7 @@
 
 给刚开始用 AI 的人：知道去哪学、在自己的工作里用起来，再一步步做出第一个作品。
 
-- **[AI From Zero](https://github.com/huaxialucaicaizi/ai-from-zero) · 零基础学 AI**（建设中）  
+- **[AI From Zero](https://github.com/huaxialucaicaizi/ai-from-zero) · 零基础学 AI**（🧪 可试用）  
   一个仓库装下 6 个 Skill，按学习路径一步步来。
 
 包含 6 个 Skill：
